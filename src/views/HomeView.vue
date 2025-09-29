@@ -1,6 +1,6 @@
 <template>
   <div class="home">
-    <h1>Bienvenue sur CinéCritique !</h1>
+    <h1>Bienvenue sur BéniCiné !</h1>
     <div v-if="isLoading">Chargement…</div>
     <div v-else>
       <div class="movies-grid">
