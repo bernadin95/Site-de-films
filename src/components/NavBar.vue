@@ -1,6 +1,6 @@
 <template>
     <nav class="navbar">
-      <router-link to="/">CinéCritique</router-link>
+      <router-link to="/">BeniCine</router-link>
       <form @submit.prevent="onSearch" class="search-form">
         <input v-model="query" placeholder="Mots-clés" />
         <input type="number" v-model="year" placeholder="Année" />
